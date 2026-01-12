@@ -1,0 +1,63 @@
+---
+title: Training Content Authoring System - User Flows
+---
+
+flowchart TB
+    subgraph AUTH["Authentication"]
+        A1[Landing Page] --> A2{Authenticated?}
+        A2 -->|No| A3[OAuth Login]
+        A3 --> A2
+        A2 -->|Yes| DASH
+    end
+
+    subgraph DASH["Dashboard"]
+        D1[Home] --> D2[Stats Overview]
+        D1 --> D3[Recent Trainings]
+        D1 --> D4[Quick Actions]
+    end
+
+    subgraph TRAIN["Training Management"]
+        T1[Training List] --> T2[Filter/Search]
+        T1 --> T3[Select Training]
+        T3 --> T4[Edit]
+        T3 --> T5[Clone]
+        T3 --> T6[Delete]
+        T3 --> T7[Version History]
+    end
+
+    subgraph EDIT["Training Editor"]
+        E1[Editor View] --> E2[Edit Title/Desc]
+        E1 --> E3[Add Module]
+        E3 --> E4[Add Sticky]
+        E4 --> E5[Add Task]
+        E5 --> E6{Task Type}
+        E6 -->|Content| E7[Content Editor]
+        E6 -->|Assessment| E8[Assessment Builder]
+    end
+
+    subgraph AI["AI Generation"]
+        AI1[Enter Prompt] --> AI2[Select Sources]
+        AI2 --> AI3[Generate]
+        AI3 --> AI4[Review Output]
+        AI4 --> AI5[Accept/Edit/Regen]
+        AI5 --> AI6[Save Training]
+    end
+
+    subgraph KB["Knowledge Base"]
+        K1[View Sources] --> K2[Upload Doc]
+        K1 --> K3[Add URL]
+        K1 --> K4[Add Text]
+    end
+
+    subgraph WF["Workflow"]
+        W1[Draft] --> W2[Submit Review]
+        W2 --> W3{Approved?}
+        W3 -->|Yes| W4[Publish]
+        W3 -->|No| W5[Revise]
+        W5 --> W2
+    end
+
+    D4 --> T1
+    D4 --> AI1
+    T4 --> E1
+    AI6 --> E1
