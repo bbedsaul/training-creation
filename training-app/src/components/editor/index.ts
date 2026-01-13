@@ -20,3 +20,28 @@ export { AddModuleModal } from "./AddModuleModal";
 export { AddStickyModal } from "./AddStickyModal";
 export { AddTaskSheet } from "./AddTaskSheet";
 export { TaskTypeCard } from "./TaskTypeCard";
+
+// Task editors
+export { TaskEditorModal } from "./TaskEditorModal";
+export { VideoTaskEditor } from "./VideoTaskEditor";
+export { AudioTaskEditor } from "./AudioTaskEditor";
+export { EmbedTaskEditor } from "./EmbedTaskEditor";
+export { DocumentTaskEditor } from "./DocumentTaskEditor";
+export { RichTextEditor } from "./RichTextEditor";
+
+// AI content features
+export { AIContentAssistPanel } from "./AIContentAssistPanel";
+
+// Assessment editor
+export { AssessmentEditor } from "./AssessmentEditor";
+export { AssessmentSettings } from "./AssessmentSettings";
+export { QuestionsList } from "./QuestionsList";
+export { QuestionCard } from "./QuestionCard";
+export { AddQuestionSheet } from "./AddQuestionSheet";
+
+// Question type editors
+export { MultipleChoiceEditor } from "./MultipleChoiceEditor";
+export { TrueFalseEditor } from "./TrueFalseEditor";
+export { FillInBlankEditor } from "./FillInBlankEditor";
+export { MatchingEditor } from "./MatchingEditor";
+export { OrderingEditor } from "./OrderingEditor";
