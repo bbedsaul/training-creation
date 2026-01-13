@@ -20,6 +20,7 @@
     "@tiptap/pm": "^3.15.3",
     "@tiptap/react": "^3.15.3",
     "@tiptap/starter-kit": "^3.15.3",
+    "@types/uuid": "^11.0.0",
     "clsx": "^2.1.1",
     "lucide-react": "^0.562.0",
     "next": "14.2.35",
@@ -27,6 +28,7 @@
     "react-dom": "^18",
     "react-hook-form": "^7.71.0",
     "tailwind-merge": "^3.4.0",
+    "uuid": "^13.0.0",
     "zod": "^4.3.5"
   },
   "devDependencies": {
