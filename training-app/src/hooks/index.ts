@@ -5,3 +5,4 @@ export { useToast } from "./useToast";
 export { useDashboardData } from "./useDashboardData";
 export { useTrainingsFilter } from "./useTrainingsFilter";
 export { useTrainings } from "./useTrainings";
+export { useTrainingEditor } from "./useTrainingEditor";
