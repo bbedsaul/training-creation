@@ -8,3 +8,6 @@ export { TrainingOptionsSheet } from "./TrainingOptionsSheet";
 export { DeleteConfirmModal } from "./DeleteConfirmModal";
 export { CloneTrainingModal } from "./CloneTrainingModal";
 export { BulkActionsBar } from "./BulkActionsBar";
+export { CreateTrainingForm } from "./CreateTrainingForm";
+export { WorkflowToggle } from "./WorkflowToggle";
+export { AICreateOption } from "./AICreateOption";
