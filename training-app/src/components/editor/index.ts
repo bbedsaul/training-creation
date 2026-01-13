@@ -45,3 +45,18 @@ export { TrueFalseEditor } from "./TrueFalseEditor";
 export { FillInBlankEditor } from "./FillInBlankEditor";
 export { MatchingEditor } from "./MatchingEditor";
 export { OrderingEditor } from "./OrderingEditor";
+
+// Workflow components
+export { WorkflowStepper } from "./WorkflowStepper";
+export { SubmitForReviewForm } from "./SubmitForReviewForm";
+export { WorkflowModal } from "./WorkflowModal";
+
+// Version history
+export { VersionItem } from "./VersionItem";
+export { VersionHistoryModal } from "./VersionHistoryModal";
+
+// Collaboration
+export { CollaboratorItem } from "./CollaboratorItem";
+export type { Collaborator, CollaboratorRole } from "./CollaboratorItem";
+export { InviteCollaboratorForm } from "./InviteCollaboratorForm";
+export { CollaboratorsModal } from "./CollaboratorsModal";
