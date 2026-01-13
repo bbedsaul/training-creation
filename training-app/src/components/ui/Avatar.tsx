@@ -6,7 +6,7 @@ import { cn } from "@/utils/cn";
 type AvatarProps = {
   src?: string | null;
   name: string;
-  size?: "sm" | "md" | "lg";
+  size?: "sm" | "md" | "lg" | "xl";
   className?: string;
 };
 
@@ -14,6 +14,7 @@ const sizeClasses = {
   sm: "h-8 w-8 text-small",
   md: "h-10 w-10 text-body",
   lg: "h-12 w-12 text-h3",
+  xl: "h-20 w-20 text-h1",
 };
 
 function getInitials(name: string): string {
@@ -57,7 +58,7 @@ export function Avatar({ src, name, size = "md", className }: AvatarProps) {
           alt={name}
           fill
           className="object-cover"
-          sizes={size === "sm" ? "32px" : size === "md" ? "40px" : "48px"}
+          sizes={size === "sm" ? "32px" : size === "md" ? "40px" : size === "lg" ? "48px" : "80px"}
         />
       </div>
     );
